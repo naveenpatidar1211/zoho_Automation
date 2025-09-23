@@ -1,0 +1,465 @@
+{
+  "Territory 1": {
+    "Florida": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+      
+    },
+    "Georgia": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit":85,
+      "Employee Termination": 125
+    },
+    "Alabama": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Mississippi": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Tennessee": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Kentucky": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Virginia": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "North Carolina": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "South Carolina": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    }
+  },
+  "Territory 2": {
+    "Texas": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Oklahoma": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Kansas": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit":85,
+      "Employee Termination": 125
+    },
+    "Missouri": {
+      "Unarmed Security": 60,
+      "Armed Security": 90,
+      "Fire Watch Guard": 65,
+      "Body Guard Unarmed": 105,
+      "Body Guard Armed": 115,
+      "Body Guard with Suit": 125,
+      "Employee Termination": 125
+    },
+    "Arkansas": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Louisiana": {
+      "Unarmed Security": 29.5,
+      "Armed Security": 50,
+      "Fire Watch Guard": 35,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    }
+  },
+  "Territory 3": {
+    "Southern California": {
+      "Unarmed Security": 35.5,
+      "Armed Security": 60,
+      "Fire Watch Guard": 45,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Central California": {
+      "Unarmed Security": 35.5,
+      "Armed Security": 60,
+      "Fire Watch Guard": 45,
+      "Body Guard Unarmed": 60,
+      "Body Guard Armed": 75,
+      "Body Guard with Suit": 85,
+      "Employee Termination": 125
+    },
+    "Nevada": {
+      "Unarmed Security": 50,
+      "Armed Security": 75,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Utah": {
+      "Unarmed Security": 50,
+      "Armed Security": 75,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 100,
+      "Body Guard with Suit": 110,
+      "Employee Termination": 125
+    },
+    "Colorado": {
+      "Unarmed Security": 50,
+      "Armed Security": 75,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 100,
+      "Body Guard with Suit": 110,
+      "Employee Termination": 125
+    },
+    "New Mexico": {
+      "Unarmed Security": 55,
+      "Armed Security": 80,
+      "Fire Watch Guard": 60,
+      "Body Guard Unarmed": 95,
+      "Body Guard Armed": 105,
+      "Body Guard with Suit": 115,
+      "Employee Termination": 125
+    },
+    "Arizona": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 105,
+      "Body Guard with Suit": 115,
+      "Employee Termination": 125
+    }
+  },
+  "Territory 4": {
+    "Northern California": {
+      "Unarmed Security": 50,
+      "Armed Security": 75,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Oregon": {
+      "Unarmed Security": 50,
+      "Armed Security": 75,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Washington": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Idaho": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Montana": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Wyoming": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    }
+  },
+  "Territory 5": {
+    "Illinois": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Iowa": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Nebraska": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "South Dakota": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "North Dakota": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Minnesota": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Wisconsin": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Michigan": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Indiana": {
+      "Unarmed Security": 50,
+      "Armed Security": 70,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    }
+  },
+  "Territory 6": {
+    "New York": {
+      "Unarmed Security": 30,
+      "Armed Security": 75,
+      "Fire Watch Guard": 45,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 100,
+      "Body Guard with Suit": 110,
+      "Employee Termination": 125
+    },
+    "New Jersey": {
+      "Unarmed Security": 30,
+      "Armed Security": 75,
+      "Fire Watch Guard": 45,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 100,
+      "Body Guard with Suit": 110,
+      "Employee Termination": 125
+    },
+    "Delaware": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Pennsylvania": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Washington DC": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Maryland": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "West Virginia": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Ohio": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "Connecticut": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Rhode Island": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Massachusetts": {
+      "Unarmed Security": 40,
+      "Armed Security": 60,
+      "Fire Watch Guard": 55,
+      "Body Guard Unarmed": 85,
+      "Body Guard Armed": 95,
+      "Body Guard with Suit": 105,
+      "Employee Termination": 125
+    },
+    "New Hampshire": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    },
+    "Vermont": {
+      "Unarmed Security": 65,
+      "Armed Security": 95,
+      "Fire Watch Guard": 70,
+      "Body Guard Unarmed": 110,
+      "Body Guard Armed": 120,
+      "Body Guard with Suit": 130,
+      "Employee Termination": 125
+    }
+  }
+}
