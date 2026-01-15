@@ -1,3 +1,4 @@
+import os
 import base64
 import requests
 import io
@@ -77,9 +78,9 @@ def approved(user, status, date):
                 "Billing_Code": "94105",
                 "Category": date,
                 "Owner": {
-                    "id": "your id",
-                    "full_name": "your organization mail",
-                    "name": "name"
+                    "id": os.environ.get("USER_ID"),
+                    "full_name": os.environ.get("USER_NAME"),
+                    "name": os.environ.get("USER_NAME")
                 }
             }
         ],
@@ -361,9 +362,9 @@ def form_submit(data,db):
 
 
 def email_sender(inserted_id,email,fullname):
-    sender_email = "write sender mail"
-    receiver_email = "write reciever's mail"
-    app_password = "write app password"
+    sender_email = os.environ.get("EMAIL_SENDER")
+    receiver_email = os.environ.get("ADMIN_EMAIL")
+    app_password = os.environ.get("EMAIL_APP_PASSWORD")
 
     subject = "New Form Submission Received"
 

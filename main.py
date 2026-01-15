@@ -1,3 +1,4 @@
+import os
 from flask import Flask, request, jsonify
 from store_lead import store_lead
 from convert_lead import convert_lead
@@ -53,16 +54,16 @@ app.config['MAX_FORM_MEMORY_SIZE'] = 50 * 1024 * 1024   # 50 MB in RAM
 app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024     # 50 MB total request size
 
 # Database config
-DB_USER = "db name "
-DB_PASSWORD = "your db password"
-DB_HOST = "your db host"
-DB_PORT = "post"
-DB_NAME = "your database name "
+DB_USER = os.environ.get("DB_USER")
+DB_PASSWORD = os.environ.get("DB_PASSWORD")
+DB_HOST = os.environ.get("DB_HOST")
+DB_PORT = os.environ.get("DB_PORT")
+DB_NAME = os.environ.get("DB_NAME")
 app.config['SQLALCHEMY_DATABASE_URI'] = f'postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 # JWT config
-app.config["JWT_SECRET_KEY"] = "super-secret"  # Change in production!
+app.config["JWT_SECRET_KEY"] = os.environ.get("JWT_SECRET_KEY")
 app.config["JWT_REFRESH_TOKEN_EXPIRES"] = timedelta(days=30)
 jwt = JWTManager(app)
 

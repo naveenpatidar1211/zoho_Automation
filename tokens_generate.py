@@ -4,8 +4,8 @@ import requests
 from datetime import datetime, timedelta
 
 TOKEN_FILE = "zoho_tokens.json"
-CLIENT_ID = "zoho crm client id "
-CLIENT_SECRET = "zoho crm client secret"
+CLIENT_ID = os.environ.get("ZOHO_CLIENT_ID")
+CLIENT_SECRET = os.environ.get("ZOHO_CLIENT_SECRET")
 REFRESH_TOKEN_URL = "https://accounts.zoho.com/oauth/v2/token"
 
 def load_tokens():

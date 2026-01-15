@@ -1,19 +1,22 @@
+import os
 import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
 
 def guard_email(email):
-   sender_email = "your emailid"
-   receiver_email = email
-   app_password = " your app password"
+    """Send application confirmation email to guard applicant."""
+    sender_email = os.environ.get("EMAIL_SENDER")
+    receiver_email = email
+    app_password = os.environ.get("EMAIL_APP_PASSWORD")
 
-   subject = "Thank You for Applying – Fast Guard Service"
+    # Validate required environment variables
+    if not sender_email or not app_password:
+        raise ValueError("EMAIL_SENDER and EMAIL_APP_PASSWORD environment variables must be set")
 
-    
-  
+    subject = "Thank You for Applying – Fast Guard Service"
 
-   html = """
+    html = """
 <html>
   <body style="margin:0; padding:0; font-family: Arial, Helvetica, sans-serif; background-color:#f9f9fb; color:#333333;">
     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:600px; margin:auto;">
@@ -48,24 +51,30 @@ def guard_email(email):
 </html>
 """
 
+    try:
+        # Compose the email
+        msg = MIMEMultipart("alternative")
+        msg['Subject'] = subject
+        msg['From'] = sender_email
+        msg['To'] = receiver_email
+        msg.attach(MIMEText(html, "html"))
 
-    # Compose the email
-   msg = MIMEMultipart("alternative")
-   msg['Subject'] = subject
-   msg['From'] = sender_email
-   msg['To'] = receiver_email
+        # Send the email
+        server = smtplib.SMTP("smtp.gmail.com", 587)
+        server.starttls()
+        server.login(sender_email, app_password)
+        server.sendmail(sender_email, receiver_email, msg.as_string())
+        server.quit()
 
-   msg.attach(MIMEText(html, "html"))
+        print("Application confirmation email sent successfully.")
+        return "success"
 
-    # Send the email
-   server = smtplib.SMTP("smtp.gmail.com", 587)
-   server.starttls()
-   server.login(sender_email, app_password)
-   server.sendmail(sender_email, receiver_email, msg.as_string())
-   server.quit()
-
-   print("Structured HTML email sent to admin successfully.")
-   return "success"
+    except smtplib.SMTPException as e:
+        print(f"Failed to send email: {str(e)}")
+        raise Exception(f"Email sending failed: {str(e)}")
+    except Exception as e:
+        print(f"Unexpected error sending email: {str(e)}")
+        raise Exception(f"Unexpected error: {str(e)}")
 
 
 
@@ -73,16 +82,18 @@ def guard_email(email):
 
 
 def reject_email(email):
-   sender_email = "write sender eamil"
-   receiver_email = email
-   app_password = "write app password"
+    """Send application rejection email to guard applicant."""
+    sender_email = os.environ.get("EMAIL_SENDER")
+    receiver_email = email
+    app_password = os.environ.get("EMAIL_APP_PASSWORD")
 
-   subject = "Application Status – Fast Guard Service"
+    # Validate required environment variables
+    if not sender_email or not app_password:
+        raise ValueError("EMAIL_SENDER and EMAIL_APP_PASSWORD environment variables must be set")
 
+    subject = "Application Status – Fast Guard Service"
 
-
-
-   html = """
+    html = """
 <html>
   <body style="margin:0; padding:0; font-family: Arial, Helvetica, sans-serif; background-color:#f9f9fb; color:#333333;">
     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:600px; margin:auto;">
@@ -121,21 +132,27 @@ def reject_email(email):
 </html>
 """
 
+    try:
+        # Compose the email
+        msg = MIMEMultipart("alternative")
+        msg['Subject'] = subject
+        msg['From'] = sender_email
+        msg['To'] = receiver_email
+        msg.attach(MIMEText(html, "html"))
 
-    # Compose the email
-   msg = MIMEMultipart("alternative")
-   msg['Subject'] = subject
-   msg['From'] = sender_email
-   msg['To'] = receiver_email
+        # Send the email
+        server = smtplib.SMTP("smtp.gmail.com", 587)
+        server.starttls()
+        server.login(sender_email, app_password)
+        server.sendmail(sender_email, receiver_email, msg.as_string())
+        server.quit()
 
-   msg.attach(MIMEText(html, "html"))
+        print("Application rejection email sent successfully.")
+        return "success"
 
-    # Send the email
-   server = smtplib.SMTP("smtp.gmail.com", 587)
-   server.starttls()
-   server.login(sender_email, app_password)
-   server.sendmail(sender_email, receiver_email, msg.as_string())
-   server.quit()
-
-   print("Structured HTML email sent to admin successfully.")
-   return "success"
+    except smtplib.SMTPException as e:
+        print(f"Failed to send rejection email: {str(e)}")
+        raise Exception(f"Email sending failed: {str(e)}")
+    except Exception as e:
+        print(f"Unexpected error sending rejection email: {str(e)}")
+        raise Exception(f"Unexpected error: {str(e)}")
